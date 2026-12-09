@@ -1,0 +1,29 @@
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Generated results
+output/
+build/
+dist/
+*.egg-info/
+
+# Local working documents
+/Báo cáo/
+/PROMPT_NANG_CAP.md
+
+# Credentials and editor settings
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
